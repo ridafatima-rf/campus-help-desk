@@ -55,7 +55,7 @@ def main():
         print(f"Free storage remaining: {free_percent:.1f}%")
 
         if free_percent < 10:
-            print("WARNING: Low storage space remaining!")
+            print("WARNING: Low storage space remaining (less than 10% free)!")
     else:
         print("Result: the backup copies do NOT fit in the available storage.")
 
