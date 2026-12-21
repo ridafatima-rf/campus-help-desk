@@ -237,8 +237,10 @@ The program includes:
 - Time access was removed: 21 December 2026, approximately 5:55 PM
 
 **Evidence:**
-- Access granted: `screenshots/task5\_access\_granted.png`
-- Access removed: `screenshots/task5\_access\_removed.png`
+
+![Access granted](screenshots/task5_access_granted.png)
+
+![Access removed](screenshots/task5_access_removed.png)
 
 ### 5.4 Security Risks and Mitigation
 
