@@ -1,8 +1,8 @@
 # CS-117 Open-Ended Lab Report
 ## Campus Computer Lab Help Desk
 
-**Name:** ____________________
-**Roll Number:** ____________________
+**Name:** Rida Fatima
+**Roll Number:** 597795
 **Class:** 2K26-CS16
 
 **Note:** All records and examples used in this project are fictional.
